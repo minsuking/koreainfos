@@ -1,0 +1,28 @@
+baseURL = "https://sspayback.koreainfos.com/"
+title   = "Korea Infos - 상생페이백 가이드"
+theme   = "PaperMod"
+paginate = 12
+enableRobotsTXT = true
+defaultContentLanguage = "ko"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  defaultTheme = "light"
+  ShowReadingTime = true
+  ShowToc = false
+  ShowShareButtons = true
+
+  [params.homeInfoParams]
+    Title = "🌏 Korea Infos"
+    Content = "상생페이백 신청 가이드, 지원 대상, 카드사별 안내를 한 곳에서."
